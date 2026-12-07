@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6fa;	
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #172b7a;
+            font-size: 32px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #777;
+            margin-top: 8px;
+            margin-bottom: 25px;
+        }
+
+        .line {
+            width: 80px;
+            height: 3px;
+            background: #172b7a;
+            margin: auto;
+            margin-bottom: 25px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 22px;
+        }
+
+        .form-group {
+            flex: 1;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #222;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #4c46e5;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .gender,
+        .learning-mode {
+            display: flex;
+            gap: 25px;
+            padding-top: 10px;
+        }
+
+        .gender label,
+        .learning-mode label {
+            font-weight: normal;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .gender input,
+        .learning-mode input {
+            width: auto;
+        }
+
+        .terms {
+            margin-top: 20px;
+            margin-bottom: 25px;
+        }
+
+        .terms label {
+            font-weight: normal;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .terms input {
+            width: auto;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            border-top: 1px solid #ddd;
+            padding-top: 25px;
+        }
+
+        button {
+            padding: 14px 40px;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .register {
+            background: #4c46e5;
+            color: white;
+            border: none;
+        }
+
+        .reset {
+            background: white;
+            color: #333;
+            border: 1px solid #ccc;
+        }
+
+        .register:hover {
+            background: #3730b5;
+        }
+
+        .reset:hover {
+            background: #f0f0f0;
+        }
+
+        @media (max-width: 700px) {
+            .form-row {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            body {
+                padding: 15px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Course Registration Form</h1>
+
+    <p class="subtitle">Register for your preferred course</p>
+
+    <div class="line"></div>
+
+    <form>
+
+        <!-- Row 1 -->
+        <div class="form-row">
+
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email">
+            </div>
+
+        </div>
+
+        <!-- Row 2 -->
+        <div class="form-row">
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter phsdfwshone number">
+            </div>
+
+            <div class="form-group">
+                <label>Age</label>
+                <input type="number" value="18">
+            </div>
+
+        </div>
+
+        <!-- Row 3 -->
+        <div class="form-row">
+
+            <div class="form-group">
+                <label>Date of Birth</label>
+                <input type="date">
+            </div>
+
+            <div class="form-group">
+                <label>Gender</label>
+
+                <div class="gender">
+                    <label>
+                        <input type="radio" name="gender"> Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"> Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"> Other
+                    </label>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Row 4 -->
+        <div class="form-row">
+
+            <div class="form-group">
+                <label>Select Course</label>
+
+                <select>
+                    <option>Select Course</option>
+                    <option>Computer Science</option>
+                    <option>Web Development</option>
+                    <option>Data Science</option>
+                    <option>Artificial Intelligence</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Education / Qualification</label>
+                <input type="text" placeholder="Enter your qualification">
+            </div>
+
+        </div>
+
+        <!-- Row 5 -->
+        <div class="form-row">
+
+            <div class="form-group">
+                <label>College / Institution</label>
+                <input type="text" placeholder="Enter your college or institution">
+            </div>
+
+            <div class="form-group">
+                <label>Preferred Learning Mode</label>
+
+                <div class="learning-mode">
+                    <label>
+                        <input type="radio" name="mode"> Online
+                    </label>
+
+                    <label>
+                        <input type="radio" name="mode"> Offline
+                    </label>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Address -->
+        <div class="form-group">
+            <label>Address</label>
+            <textarea placeholder="Enter your complete address"></textarea>
+        </div>
+
+        <br>
+
+        <!-- Upload -->
+        <div class="form-row">
+
+            <div class="form-group">
+                <label>Upload Profile Photo</label>
+                <input type="file">
+            </div>
+
+            <div class="form-group">
+                <label>Upload ID Proof</label>
+                <input type="file">
+            </div>
+
+        </div>
+
+        <!-- Duration -->
+        <div class="form-group">
+            <label>Course Duration (in months)</label>
+            <input type="number" value="3" min="1">
+        </div>
+
+        <!-- Terms -->
+        <div class="terms">
+
+            <label>Terms & Conditions</label>
+
+            <label>
+                <input type="checkbox">
+                I agree to the Terms & Conditions
+            </label>
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+
+            <button type="submit" class="register">
+                Register Now
+            </button>
+
+            <button type="reset" class="reset">
+                Reset
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
